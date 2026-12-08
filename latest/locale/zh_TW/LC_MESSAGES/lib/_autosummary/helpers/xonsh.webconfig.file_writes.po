@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xonsh latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-22 14:59+0000\n"
+"POT-Creation-Date: 2026-12-07 21:54+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -34,4 +34,11 @@ msgstr ""
 #: ../../../../xonsh/webconfig/file_writes.py:docstring of
 #: xonsh.webconfig.file_writes.insert_into_xonshrc:2
 msgid "Places a config dict into the xonshrc."
+msgstr ""
+
+#: ../../../../xonsh/webconfig/file_writes.py:docstring of
+#: xonsh.webconfig.file_writes.is_valid_xontrib_name:2
+msgid ""
+"Module, relative and entry-point names, but nothing that could end the "
+"``xontrib load`` line or add code to it."
 msgstr ""
