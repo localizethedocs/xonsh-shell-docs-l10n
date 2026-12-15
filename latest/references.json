@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-03 18:10:28 +0600",
-      "hash" : "c374c8b07e719d07576164232dae7fb7b8349944",
-      "title" : "fix(webconfig): only accept xonfig web requests from its own local page (#6672)"
+      "date" : "2026-12-11 17:17:37 +0600",
+      "hash" : "23f0da5920c08c885c344de9112c34c9d032c1fb",
+      "title" : "fix(shell): keep TERM=dumb from creating a shell for non-interactive (#6699)"
     }
   },
   "type" : "branch",
