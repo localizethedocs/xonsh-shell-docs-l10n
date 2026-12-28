@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-03 18:10:28 +0600",
-      "hash" : "c374c8b07e719d07576164232dae7fb7b8349944",
-      "title" : "fix(webconfig): only accept xonfig web requests from its own local page (#6672)"
+      "date" : "2026-12-27 12:43:26 +0600",
+      "hash" : "43a4e183c54b66da41d97dad201337c307c7804c",
+      "title" : "ci(pre-commit): auto-update plugins (#6714)"
     }
   },
   "type" : "branch",
